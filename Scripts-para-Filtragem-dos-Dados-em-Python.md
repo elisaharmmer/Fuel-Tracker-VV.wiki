@@ -15,9 +15,9 @@
 
 # Ferramentas Utilizadas
 
-> Python: Linguagem de programação principal para o processamento e limpeza dos dados.
-> PyCharm: Ambiente de desenvolvimento integrado (IDE) utilizado para desenvolver e rodar os scripts Python.
-> Bibliotecas Python: Utilizamos várias bibliotecas populares para manipulação de dados, incluindo:
+* Python: Linguagem de programação principal para o processamento e limpeza dos dados.
+* PyCharm: Ambiente de desenvolvimento integrado (IDE) utilizado para desenvolver e rodar os scripts Python.
+* Bibliotecas Python: Utilizamos várias bibliotecas populares para manipulação de dados, incluindo:
 `Pandas: Para a manipulação de estruturas de dados (DataFrames).`
 `NumPy: Para operações matemáticas e de array.`
 `OpenPyXL: Para ler e escrever arquivos Excel.`
