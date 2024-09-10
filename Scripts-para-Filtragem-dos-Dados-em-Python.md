@@ -1,10 +1,10 @@
 <h1>SCRIPTS.PY 🐍 </h1>
 
-#Introdução
+# Introdução
 
 <p>A análise de dados relacionados aos valores de combustíveis, especificamente nos postos da cidade de Vila Velha, exige um tratamento rigoroso e eficiente, devido ao grande volume de informações e à necessidade de padronização dos dados. Neste projeto, trabalhamos com **109 planilhas** extraídas do site do governo brasileiro – Gov.br – contendo os seguintes dados: valores de combustíveis, cnpj, razão social, nome fantasia, cep, endereço e bairro. O processo de filtragem e limpeza foi realizado utilizando a linguagem Python no ambiente de desenvolvimento PyCharm. Este documento descreve em detalhes o procedimento adotado para garantir a qualidade e a integridade dos dados antes de serem utilizados para análises e insights aos usuários.
 
-#Objetivo
+# Objetivo
 
 <p>O objetivo principal foi limpar, filtrar e organizar os dados das planilhas, transformando informações brutas e desorganizadas em um conjunto de dados limpo, coerente e adequado para análises posteriores. Para isso, realizamos:</p>
 
@@ -13,7 +13,7 @@
 > Transformação dos dados para adequá-los às necessidades específicas do projeto.
 > Validação e correção de dados faltantes ou inconsistentes.
 
-#Ferramentas Utilizadas
+# Ferramentas Utilizadas
 
 > Python: Linguagem de programação principal para o processamento e limpeza dos dados.
 > PyCharm: Ambiente de desenvolvimento integrado (IDE) utilizado para desenvolver e rodar os scripts Python.
@@ -22,7 +22,7 @@
 `NumPy: Para operações matemáticas e de array.`
 `OpenPyXL: Para ler e escrever arquivos Excel.`
 
-#Etapas do Processo
+# Etapas do Processo
 
 ## 1. Carregamento e Pré-visualização dos Dados
 
