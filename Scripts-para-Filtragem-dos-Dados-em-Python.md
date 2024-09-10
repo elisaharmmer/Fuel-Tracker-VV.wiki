@@ -8,10 +8,10 @@
 
 <p>O objetivo principal foi limpar, filtrar e organizar os dados das planilhas, transformando informações brutas e desorganizadas em um conjunto de dados limpo, coerente e adequado para análises posteriores. Para isso, realizamos:</p>
 
-> Remoção de dados irrelevantes ou inconsistentes.
-> Padronização de colunas e tipos de dados.
-> Transformação dos dados para adequá-los às necessidades específicas do projeto.
-> Validação e correção de dados faltantes ou inconsistentes.
+* Remoção de dados irrelevantes ou inconsistentes.
+* Padronização de colunas e tipos de dados.
+* Transformação dos dados para adequá-los às necessidades específicas do projeto.
+* Validação e correção de dados faltantes ou inconsistentes.
 
 # Ferramentas Utilizadas
 
