@@ -1,10 +1,10 @@
 <h1>SCRIPTS.PY 🐍 </h1>
 
-# Introdução
+# Introdução 💻 
 
 <p>A análise de dados relacionados aos valores de combustíveis, especificamente nos postos da cidade de Vila Velha, exige um tratamento rigoroso e eficiente, devido ao grande volume de informações e à necessidade de padronização dos dados. Neste projeto, trabalhamos com **109 planilhas** extraídas do site do governo brasileiro – Gov.br – contendo os seguintes dados: valores de combustíveis, cnpj, razão social, nome fantasia, cep, endereço e bairro. O processo de filtragem e limpeza foi realizado utilizando a linguagem Python no ambiente de desenvolvimento PyCharm. Este documento descreve em detalhes o procedimento adotado para garantir a qualidade e a integridade dos dados antes de serem utilizados para análises e insights aos usuários.
 
-# Objetivo
+# Objetivo 🎯 
 
 <p>O objetivo principal foi limpar, filtrar e organizar os dados das planilhas, transformando informações brutas e desorganizadas em um conjunto de dados limpo, coerente e adequado para análises posteriores. Para isso, realizamos:</p>
 
@@ -13,16 +13,13 @@
 * Transformação dos dados para adequá-los às necessidades específicas do projeto.
 * Validação e correção de dados faltantes ou inconsistentes.
 
-# Ferramentas Utilizadas
+# Ferramentas Utilizadas 🛠️ 
 
 * Python: Linguagem de programação principal para o processamento e limpeza dos dados.
 * PyCharm: Ambiente de desenvolvimento integrado (IDE) utilizado para desenvolver e rodar os scripts Python.
-* Bibliotecas Python: Utilizamos várias bibliotecas populares para manipulação de dados, incluindo:
-`Pandas: Para a manipulação de estruturas de dados (DataFrames).`
-`NumPy: Para operações matemáticas e de array.`
-`OpenPyXL: Para ler e escrever arquivos Excel.`
+* Bibliotecas Python: Utilizamos várias bibliotecas populares para manipulação de dados, incluindo: Pandas, Para a manipulação de estruturas de dados (DataFrames); NumPy, para operações matemáticas e de array e OpenPyXL, para ler e escrever arquivos Excel. 📂
 
-# Etapas do Processo
+# Etapas do Processo ⚙️ 
 
 ## 1. Carregamento e Pré-visualização dos Dados
 
@@ -96,6 +93,6 @@ Esses arquivos processados foram então prontos para serem utilizados no banco d
 
 ***
 
-# Considerações Finais
+# Considerações Finais ⚡ 
 
 <p>A limpeza e a padronização dos dados de combustíveis foram cruciais para garantir que a análise posterior fosse baseada em dados confiáveis e consistentes. A utilização de Python, junto com suas poderosas bibliotecas, permitiu realizar esse trabalho de maneira eficiente, mesmo com um grande volume de dados. Com o dataset devidamente tratado, estamos prontos para realizar análises mais aprofundadas e tirar insights valiosos para o projeto.</p>
